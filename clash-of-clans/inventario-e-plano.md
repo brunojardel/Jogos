@@ -4,12 +4,19 @@ Atualizado em 29/12/2026.
 
 Prioridade: **Laboratório 17**, mantendo os 6 construtores ocupados com o que há de mais caro. Objetivos, em ordem: farm, guerra, liga.
 
+## Recursos a resgatar
+
+Recompensas dos **Jogos do Clã** disponíveis, mais a recompensa bônus por passar de 4.000 pontos pessoais. Resgate antes do prazo mostrado no jogo.
+
+- Gaste o elixir atual em muros antes de resgatar elixir ou usar runa, para não perder o que ultrapassar o cofre.
+- Só depois inicie o Laboratório 17.
+
 ## Construtores
 
 | Quando libera | O que fazer |
 | --- | --- |
-| 29/12, à noite (1º) | Melhoria de **ouro** mais cara que couber no saldo, guardando o elixir para o Lab. Antes, gaste parte do ouro em muros se ainda sobrar para a obra |
-| \~01/01 (2º e 3º) | **Laboratório 17** (30,5M elixir, 15 dias) e Depósito de Ouro 18→19 (12,5M elixir) |
+| 29/12, ~21h20 (1º) | **Laboratório 17** (30,5M elixir, 15 dias), se o elixir estiver disponível. Sem os 30,5M: melhoria de **ouro** mais cara que couber no saldo |
+| \~01/01 (2º e 3º) | Depósito de Ouro 18→19 (12,5M elixir), ou o Laboratório 17 se ainda não tiver iniciado |
 | Seguintes | Fusão Firecracker (31M ouro), Grande Guardião (26,5M elixir), Castelo do Clã 15 (31,5M elixir), Depósito de Ouro 19→20 |
 
 - ⚠️ A fusão Firecracker pode não caber no seu cofre hoje. Pela minha estimativa, o limite de ouro está em 29,5M e chega a 31M com mais um depósito no 19. Confirme tocando na barra de ouro.
@@ -24,7 +31,7 @@ O Lab 17 é o gargalo: Dragão elétrico, Dragão, Balão, P.E.K.K.A, Mago, Cura
 2. Depois, se o Lab 17 estiver pronto: Dragão elétrico 10, depois as demais tropas que você usa.
 3. Se não estiver: um feitiço de elixir do seu exército (Clonagem 21M, Relâmpago 20M ou Cura 19,5M).
 
-Uma fonte diz que a pesquisa continua durante a melhoria do Lab. Não verifiquei: confira o aviso do jogo antes de confirmar. O goblin oferece uma segunda pesquisa simultânea; veja o preço antes de aceitar.
+O Totem estará em andamento quando o Lab 17 começar. Uma fonte diz que a pesquisa continua durante a melhoria; não verifiquei, então confira o aviso do jogo. O goblin oferece uma segunda pesquisa simultânea; veja o preço antes de aceitar.
 
 ## Heróis
 
